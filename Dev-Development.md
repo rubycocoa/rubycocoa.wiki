@@ -28,6 +28,7 @@ use rake:
 
 use install.rb:
 
-     $ ruby install.rb config 
+     $ ruby install.rb config
      $ ruby install.rb setup
-     $ ruby install.rb test 
+     $ ruby install.rb test
+     $ ruby install.rb test TESTS="--testcase=TC_PassByRef" # pass test-unit options via "TESTS"
