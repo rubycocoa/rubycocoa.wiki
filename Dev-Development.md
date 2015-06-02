@@ -24,7 +24,7 @@ use rake:
      ---> framework
      <--- framework
      install.rb: test done.
-     $ rake RUBY=/opt/local/ruby2.2 # use specified version of ruby
+     $ RUBY=/opt/local/ruby2.2 rake # use specified version of ruby
 
 use install.rb:
 
